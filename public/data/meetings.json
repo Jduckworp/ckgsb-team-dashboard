@@ -1,21 +1,21 @@
 {
   "lastUpdated": "2026-12-02",
-  "summary": "CKGSB's marketing team is executing a China-first strategy, with Asia Star and the new Intelligent China program as top promotional priorities, while finalizing the knowledge website redesign and resolving a lingering email lockout issue.",
-  "summaryDetail": "The June 30 strategy sync set a clear direction: Asia Star and Intelligent China are the lead-generation flagships, with US partner programs (Stanford, Columbia, Berkeley) on hold for the first quarter. Joseph is now on the critical path—drafting target prompts, analyzing Asia Star participant profiles and CRM hot leads, and obtaining the Google Ads conversion tracking brief so the team can audit setup. The knowledge website redesign is nearing completion: the team has chosen the current layout with improved menu categorization, incorporating Joseph's editorial-style elements, and Joker is making design changes based on feedback, with a 30-minute feedback session still needed. This week's urgent operational item is the Outlook account lockout—all devices must update to the new password and JSB must confirm the backend unlock to prevent recurrence. Looking ahead, the leadership email review and press release award status update are scheduled for late November/early December, and the team must also finalize the knowledge site's video dispersal and index banners per recent decisions.",
+  "summary": "CKGSB's marketing team is driving visibility for Asia Star and the new Intelligent China program while finalizing the Knowledge website redesign, but an Outlook lockout and pending SEO plan demand immediate attention.",
+  "summaryDetail": "The top priority is the launch of the Intelligent China webpage this week, with the team tasked to drive traffic as part of a broader push to prioritize Asia Star and Intelligent China over US partnerships. In parallel, the Knowledge website redesign is nearing completion: the team has agreed on a two-menu structure, integrating BCI/BSI indices and dispersing videos by topic, but needs to hold a feedback session and for Joker to implement changes. Urgent this week: resolve the Outlook account lockout by updating credentials on all devices and confirming backend access with IT, and Joseph must draft the SEO/AI-search visibility plan covering target areas, audience, and prompts. Upcoming: the team will analyze Asia Star participant profiles and CRM hot leads, obtain the Google Ads conversion tracking brief, and prepare for the leadership email review and award status update in December.",
   "meetings": [
     {
       "id": "meeting_2026-07-20_17-41-18",
       "title": "Outlook Account Lockout Troubleshooting",
       "date": "2026-07-20",
       "attendees": [],
-      "summary": "The team troubleshoots an Outlook account lockout caused by stale saved passwords on multiple devices, re-logging in and updating credentials on laptops and phones."
+      "summary": "The team troubleshoots an Outlook account lockout caused by stale saved passwords on multiple devices, re-logging in with new credentials and unlocking the backend account."
     },
     {
       "id": "meeting_2026-07-20_14-49-12",
       "title": "Untitled Meeting",
       "date": "2026-07-20",
       "attendees": [],
-      "summary": "The transcript contains only brief, unclear fragments with no substantive discussion, so no meaningful content could be identified."
+      "summary": "The transcript contains only unintelligible fragments with no discernible discussion content."
     },
     {
       "id": "meeting_2026-07-09_16-07-28",
@@ -26,184 +26,160 @@
         "Joker",
         "Julie"
       ],
-      "summary": "The team reviewed two homepage design concepts for the knowledge website, favoring the current layout with improved menu categorization while drawing inspiration from Joseph's editorial-style design to display more articles and surface indices like BCI."
+      "summary": "The team reviewed two homepage redesign concepts for the Knowledge section, comparing them to the current site and discussing menu layout, article display, and index integration. They agreed to gather more specific feedback before Joker makes further changes."
     },
     {
       "id": "meeting_2026-06-30_15-12-49",
-      "title": "CKGSB Global Marketing Strategy Sync",
+      "title": "CKGSB Global Marketing Strategy & Program Prioritization",
       "date": "2026-06-30",
       "attendees": [
         "Joseph"
       ],
-      "summary": "The team aligned on prioritizing Asia Star and the new Intelligent China program for visibility and lead generation, while treating US partner programs (Stanford, Columbia, Berkeley) as secondary. They also discussed auditing conversion tracking setup and building target-audience/prompt research."
+      "summary": "The team discussed SEO/AI-search visibility goals for CKGSB programs, prioritizing Asia Star and the new Intelligent China program over US partnerships, and reviewed Google Ads conversion tracking setup."
     }
   ],
   "actionItems": [
     {
       "id": "m-ai-1",
-      "text": "Delete and re-add email accounts, then re-login",
+      "text": "Delete and re-add email accounts on all devices with new password",
       "meetingId": "meeting_2026-07-20_17-41-18",
       "meetingTitle": "Outlook Account Lockout Troubleshooting",
       "date": "2026-07-20",
       "owner": "Team",
       "status": "open",
-      "detail": "Remove all email accounts and sign in again to refresh credentials.",
+      "detail": "Remove old accounts and re-login to prevent repeated failed authentication.",
       "source": "meeting",
-      "category": "Email & Account Access"
+      "category": "IT & Email Setup"
     },
     {
       "id": "m-ai-2",
-      "text": "Update saved password on the home computer",
+      "text": "Check and update Outlook on home computer and phone",
       "meetingId": "meeting_2026-07-20_17-41-18",
       "meetingTitle": "Outlook Account Lockout Troubleshooting",
       "date": "2026-07-20",
       "owner": "Team",
       "status": "open",
-      "detail": "Check the home device and update or remove the stored password to prevent re-locking.",
+      "detail": "Verify any other devices with saved credentials and update passwords to avoid re-lock.",
       "source": "meeting",
-      "category": "Email & Account Access"
+      "category": "IT & Email Setup"
     },
     {
       "id": "m-ai-3",
-      "text": "Re-login Outlook on mobile phone",
+      "text": "Contact CKGSB IT to confirm backend account unlocked",
       "meetingId": "meeting_2026-07-20_17-41-18",
       "meetingTitle": "Outlook Account Lockout Troubleshooting",
       "date": "2026-07-20",
       "owner": "Team",
       "status": "open",
-      "detail": "Open Outlook on the phone and sign in with the new password.",
+      "detail": "Backend lock was cleared; confirm access is restored.",
       "source": "meeting",
-      "category": "Email & Account Access"
+      "category": "IT & Email Setup"
     },
     {
       "id": "m-ai-4",
-      "text": "Contact JSB to confirm backend account unlock",
-      "meetingId": "meeting_2026-07-20_17-41-18",
-      "meetingTitle": "Outlook Account Lockout Troubleshooting",
-      "date": "2026-07-20",
-      "owner": "Team",
-      "status": "open",
-      "detail": "Verify the backend account lock has been lifted after re-login.",
-      "source": "meeting",
-      "category": "Email & Account Access"
-    },
-    {
-      "id": "m-ai-5",
-      "text": "Share HTML file of the design concept",
-      "meetingId": "meeting_2026-07-09_16-07-28",
-      "meetingTitle": "Knowledge Website Redesign Review",
-      "date": "2026-07-09",
-      "owner": "Joseph",
-      "status": "open",
-      "detail": "Joseph offered to share the HTML file for his inspirational design layout.",
-      "source": "meeting",
-      "category": "Design Concept Review"
-    },
-    {
-      "id": "m-ai-6",
-      "text": "Hold a 30-minute feedback session to mark specific feedback",
+      "text": "Hold a 30-minute session to mark specific feedback on the designs",
       "meetingId": "meeting_2026-07-09_16-07-28",
       "meetingTitle": "Knowledge Website Redesign Review",
       "date": "2026-07-09",
       "owner": "Joseph, Julie, and team lead",
       "status": "open",
-      "detail": "The group will sit down to give specific feedback so Joker can make changes based on their input and his own judgment.",
+      "detail": "The group will sit down together to note what they like and how information should be categorized so Joker can make changes based on feedback and his own judgment.",
       "source": "meeting",
-      "category": "Design Concept Review"
+      "category": "Design Feedback"
     },
     {
-      "id": "m-ai-7",
+      "id": "m-ai-5",
+      "text": "Share the HTML file for the inspirational design",
+      "meetingId": "meeting_2026-07-09_16-07-28",
+      "meetingTitle": "Knowledge Website Redesign Review",
+      "date": "2026-07-09",
+      "owner": "Joseph",
+      "status": "open",
+      "detail": "Joseph offered to share the HTML file of the editorial-style layout so the team can reference it.",
+      "source": "meeting",
+      "category": "Design Feedback"
+    },
+    {
+      "id": "m-ai-6",
       "text": "Make design changes based on team feedback",
       "meetingId": "meeting_2026-07-09_16-07-28",
       "meetingTitle": "Knowledge Website Redesign Review",
       "date": "2026-07-09",
       "owner": "Joker",
       "status": "open",
-      "detail": "Joker will adjust the design after receiving specific feedback from the review session.",
+      "detail": "Joker will adjust the design after receiving the team's specific feedback and using his own judgment.",
       "source": "meeting",
-      "category": "Design Concept Review"
+      "category": "Design Feedback"
+    },
+    {
+      "id": "m-ai-7",
+      "text": "Draft SEO/AI-search visibility plan covering target areas, target audience, and prompts",
+      "meetingId": "meeting_2026-06-30_15-12-49",
+      "meetingTitle": "CKGSB Global Marketing Strategy & Program Prioritization",
+      "date": "2026-06-30",
+      "owner": "Joseph",
+      "status": "open",
+      "detail": "Joseph to draft the areas to show up in, target focus, and search prompts, with review by the team.",
+      "source": "meeting",
+      "category": "Website & SEO"
     },
     {
       "id": "m-ai-8",
-      "text": "Draft the areas/prompts we want to show up for and target focus",
+      "text": "Analyze existing Asia Star participant profiles and CRM hot leads",
       "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
+      "meetingTitle": "CKGSB Global Marketing Strategy & Program Prioritization",
       "date": "2026-06-30",
-      "owner": "Joseph",
+      "owner": "Team",
       "status": "open",
-      "detail": "Prepare a draft covering the search areas, target audience focus, and prompts (e.g., AI in China, EVs in China), to be reviewed together.",
+      "detail": "Review representative customer profiles (company, age, location) and CRM-scored leads to inform target audience and geographies.",
       "source": "meeting",
-      "category": "Website & SEO"
+      "category": "Asia Start Campaign"
     },
     {
       "id": "m-ai-9",
-      "text": "Analyze existing Asia Star participant profiles and CRM hot leads",
+      "text": "Obtain detailed brief on Google Ads conversion tracking setup",
       "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
+      "meetingTitle": "CKGSB Global Marketing Strategy & Program Prioritization",
       "date": "2026-06-30",
-      "owner": "Joseph",
+      "owner": "Team",
       "status": "open",
-      "detail": "Review representative profiles of past participants and scored CRM leads to identify key geographic regions and audience segments.",
+      "detail": "Request a written description with examples of each conversion event so the team can validate tracking before optimizing.",
       "source": "meeting",
-      "category": "Asia Start Campaign"
+      "category": "Website & SEO"
     },
     {
       "id": "m-ai-10",
-      "text": "Obtain a brief on the Google Ads conversion tracking setup",
+      "text": "Drive traffic to Intelligent China webpage launching this week",
       "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
-      "date": "2026-06-30",
-      "owner": "Joseph",
-      "status": "open",
-      "detail": "Ask the SEO manager for a detailed description and examples of each conversion event so the team can validate tracking before optimizing.",
-      "source": "meeting",
-      "category": "Website & SEO"
-    },
-    {
-      "id": "m-ai-11",
-      "text": "Audit conversion tracking setup once brief is received",
-      "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
+      "meetingTitle": "CKGSB Global Marketing Strategy & Program Prioritization",
       "date": "2026-06-30",
       "owner": "Team",
       "status": "open",
-      "detail": "Verify each conversion event is working as intended so campaigns optimize against the correct events.",
+      "detail": "Support email campaigns from July and China events in August/September to drive traffic to the new page.",
       "source": "meeting",
-      "category": "Website & SEO"
+      "category": "Intelligent China Program"
     },
     {
-      "id": "m-ai-12",
-      "text": "Prioritize Asia Star and Intelligent China promotion; hold US programs",
-      "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
-      "date": "2026-06-30",
-      "owner": "Team",
-      "status": "open",
-      "detail": "Focus initial efforts on the two China-based programs, with Berkeley as a possible third priority, and revisit US partnerships later.",
-      "source": "meeting",
-      "category": "Asia Start Campaign"
-    },
-    {
-      "id": "e-ai-13",
-      "text": "Prepare to review the leadership email again and send it out with links in the email body this Friday",
+      "id": "e-ai-11",
+      "text": "Prepare to review the leadership email again and send it out with the Knowledge site links in the email body this Friday",
       "meetingId": "email",
       "meetingTitle": "Re: Knowledge Website Review",
       "date": "2026-12-02",
       "owner": "Ira ZAKA",
       "status": "open",
-      "detail": "Ira asks Joseph whether the Knowledge site will be up tomorrow and plans to resend the leadership email with links on Friday.",
+      "detail": "Ira asks Joseph whether the Knowledge site will be up tomorrow so the leadership email can be reviewed and sent Friday with links embedded.",
       "source": "email",
       "category": "PR & Media"
     },
     {
-      "id": "e-ai-14",
-      "text": "Update the award status in the press release once results are known",
+      "id": "e-ai-12",
+      "text": "Update the award status in the press release once results are known on Dec 4",
       "meetingId": "email",
       "meetingTitle": "Re: Finalists Announced: 2026 Sustainability and Responsibility Leadership Conference and Awards Ceremony",
       "date": "2026-11-26",
       "owner": "TIAN Xuefang",
       "status": "open",
-      "detail": "Julie drafted a short press release for the AmCham award and will update the status on Dec 4 after results.",
+      "detail": "Julie drafted a short press release for the AmCham Shanghai Sustainability award and will update the award status after Dec 4 results.",
       "source": "email",
       "category": "PR & Media"
     }
@@ -211,7 +187,7 @@
   "decisions": [
     {
       "id": "m-d-1",
-      "text": "All devices must update to the new password to avoid repeated account lockouts",
+      "text": "Use new password across all devices and remove stale saved accounts",
       "meetingId": "meeting_2026-07-20_17-41-18",
       "meetingTitle": "Outlook Account Lockout Troubleshooting",
       "date": "2026-07-20",
@@ -227,7 +203,7 @@
     },
     {
       "id": "m-d-3",
-      "text": "Keep the two-menu structure with school menu at top and knowledge menu centered",
+      "text": "Keep the two-menu structure with the School menu at top and Knowledge menu",
       "meetingId": "meeting_2026-07-09_16-07-28",
       "meetingTitle": "Knowledge Website Redesign Review",
       "date": "2026-07-09",
@@ -235,7 +211,7 @@
     },
     {
       "id": "m-d-4",
-      "text": "Bring BCI and BSI indices banners into the knowledge section",
+      "text": "Bring BCI and BSI indices into the Knowledge section",
       "meetingId": "meeting_2026-07-09_16-07-28",
       "meetingTitle": "Knowledge Website Redesign Review",
       "date": "2026-07-09",
@@ -243,7 +219,7 @@
     },
     {
       "id": "m-d-5",
-      "text": "Do not add a stock market ticker at the top of the homepage",
+      "text": "Do not add a stock-market ticker at the top of the homepage",
       "meetingId": "meeting_2026-07-09_16-07-28",
       "meetingTitle": "Knowledge Website Redesign Review",
       "date": "2026-07-09",
@@ -251,38 +227,22 @@
     },
     {
       "id": "m-d-6",
-      "text": "Use the current knowledge layout as the base, incorporating select ideas from Joseph's editorial-style design",
-      "meetingId": "meeting_2026-07-09_16-07-28",
-      "meetingTitle": "Knowledge Website Redesign Review",
-      "date": "2026-07-09",
+      "text": "Prioritize Asia Star and Intelligent China as top two programs; US partnerships (Stanford, Columbia) on hold initially.",
+      "meetingId": "meeting_2026-06-30_15-12-49",
+      "meetingTitle": "CKGSB Global Marketing Strategy & Program Prioritization",
+      "date": "2026-06-30",
       "source": "meeting"
     },
     {
       "id": "m-d-7",
-      "text": "Asia Star and Intelligent China are the top two promotional priorities; US partner programs are secondary.",
+      "text": "Consider Berkeley program as a possible third priority and include it in the audit phase.",
       "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
+      "meetingTitle": "CKGSB Global Marketing Strategy & Program Prioritization",
       "date": "2026-06-30",
       "source": "meeting"
     },
     {
-      "id": "m-d-8",
-      "text": "Berkeley is the preferred third priority among US programs if capacity allows.",
-      "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
-      "date": "2026-06-30",
-      "source": "meeting"
-    },
-    {
-      "id": "m-d-9",
-      "text": "US partnership promotion is put on hold for the first quarter to focus on China programs.",
-      "meetingId": "meeting_2026-06-30_15-12-49",
-      "meetingTitle": "CKGSB Global Marketing Strategy Sync",
-      "date": "2026-06-30",
-      "source": "meeting"
-    },
-    {
-      "id": "e-d-10",
+      "id": "e-d-8",
       "text": "Use only the English name (Cheung Kong Graduate School of Business) on the potential award, consistent with last year",
       "meetingId": "email",
       "meetingTitle": "Re: CONGRATS FINALIST | 2026 Sustainability and Responsibility Leadership Awards",
